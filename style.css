@@ -148,9 +148,6 @@ body{
     gap:1rem;
 }
 
-.projects-container{
-}
-
 .projects{
     height: 93%;
     display: grid;
@@ -166,14 +163,65 @@ body{
     padding: 1rem 2rem;
     display: flex;
     flex-direction: column;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
 .icon-container{
     display: flex;
     align-self: flex-end;
-    gap: 1rem;
+    gap: 2rem;
 }
 
-.side-content{
-    background-color: greenyellow;
+.side-content-grid{
+    height: 93%;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr;
+    margin-top: 1rem;
+    gap:15px;
 }
+.text-container{
+    flex:1;
+}
+
+.side-container{
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    display: flex;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+hr{
+    color: #ccc;
+    border-color: #ccc;
+    margin: 1rem 0;
+}
+
+.trending-container{
+    display: grid;
+    grid-template-rows: min-content 1fr;
+    grid-template-columns: 1fr;
+    gap:15px;
+}
+
+.trending{
+    display:flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 1rem;
+    justify-content: center;
+    gap: 1.5em;
+}
+
+.user-container{
+    display: flex;
+    gap:1rem;
+}
+
+.user-text{
+    align-self: center;
+}
+
